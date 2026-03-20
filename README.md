@@ -1,8 +1,11 @@
 # TaskBoard (Kanban)
 
 Manage all your daily task through this board to track it. 
-Features includes: Add/Edit/Delete and drag and drop to change the status.
+Features includes: Add/Edit/Delete and drag and drop to change the status similar to Jira board we use for our task management.
 
+**Live Demo** https://taskboard-appp.netlify.app/
+
+<img width="3352" height="1840" alt="image" src="https://github.com/user-attachments/assets/77d772f9-8e00-4c24-9396-1d617cb76412" />
 
 
 
@@ -10,7 +13,7 @@ Features includes: Add/Edit/Delete and drag and drop to change the status.
 
 ```bash
 git clone "https://github.com/Cniteshch/taskBoard"
-cd taskflow
+cd taskBoard
 npm install
 npm run dev       # starts dev server at http://localhost:5173
 npm run build     # production build
