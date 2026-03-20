@@ -1,7 +1,14 @@
 # TaskBoard (Kanban)
 
 Manage all your daily task through this board to track it. 
-Features includes: Add/Edit/Delete and drag and drop to change the status similar to Jira board we use for our task management.
+
+## Features includes:
+* Add New task
+* Edit existing task
+* Delete task
+* Drag and drop to change task status
+* Theme bases dark and light mode
+* Search task by name or assigned user
 
 **Live Demo** https://taskboard-appp.netlify.app/
 
