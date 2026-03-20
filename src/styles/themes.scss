@@ -1,0 +1,137 @@
+@use 'sass:map';
+
+// src/styles/themes.scss
+// Theme color definitions for light and dark modes
+
+// Dark Mode (Default)
+$dark-theme: (
+  // Backgrounds
+  'bg': #0f0f11,
+  'bg2': #17171a,
+  'bg3': #1e1e22,
+  'bg4': #26262b,
+  
+  // Borders
+  'border': #2e2e35,
+  'border2': #3a3a44,
+  
+  // Text
+  'text': #f0f0f4,
+  'text2': #9494a8,
+  'text3': #5c5c72,
+  
+  // Accent
+  'accent': #7c6af7,
+  'accent2': #9d8ff8,
+  'accent-bg': rgba(124, 106, 247, 0.1),
+  
+  // Status
+  'danger': #f87171,
+  'success': #4ade80,
+  'warning': #fbbf24,
+  'info': #fb923c,
+  
+  // Priority colors
+  'pri-low-bg': #1a3a1a,
+  'pri-low-text': #4ade80,
+  'pri-medium-bg': #2a2a0a,
+  'pri-medium-text': #fbbf24,
+  'pri-high-bg': #3a1a0a,
+  'pri-high-text': #fb923c,
+  'pri-critical-bg': #3a0a0a,
+  'pri-critical-text': #f87171,
+  
+  // Toast
+  'toast-success-bg': #0a2e1a,
+  'toast-success-border': #2a5a2a,
+  'toast-success-text': #4ade80,
+  'toast-error-bg': #3a0a0a,
+  'toast-error-border': #5a1a1a,
+  'toast-error-text': #f87171,
+);
+
+// Light Mode
+$light-theme: (
+  // Backgrounds
+  'bg': #ffffff,
+  'bg2': #f8f8fa,
+  'bg3': #f0f0f4,
+  'bg4': #e8e8ec,
+  
+  // Borders
+  'border': #e0e0e4,
+  'border2': #d0d0d8,
+  
+  // Text
+  'text': #1a1a1e,
+  'text2': #6b6b7a,
+  'text3': #9494a8,
+  
+  // Accent
+  'accent': #7c6af7,
+  'accent2': #6b5ad6,
+  'accent-bg': rgba(124, 106, 247, 0.1),
+  
+  // Status
+  'danger': #dc2626,
+  'success': #16a34a,
+  'warning': #d97706,
+  'info': #0284c7,
+  
+  // Priority colors
+  'pri-low-bg': #dbeafe,
+  'pri-low-text': #0d47a1,
+  'pri-medium-bg': #fef08a,
+  'pri-medium-text': #92400e,
+  'pri-high-bg': #fed7aa,
+  'pri-high-text': #7c2d12,
+  'pri-critical-bg': #fee2e2,
+  'pri-critical-text': #7f1d1d,
+  
+  // Toast
+  'toast-success-bg': #dcfce7,
+  'toast-success-border': #86efac,
+  'toast-success-text': #166534,
+  'toast-error-bg': #fee2e2,
+  'toast-error-border': #fca5a5,
+  'toast-error-text': #991b1b,
+);
+
+// Function to get theme color
+@function color($key, $theme: $dark-theme) {
+  @return map.get($theme, $key);
+}
+
+// Mixin to apply theme
+@mixin apply-theme($theme) {
+  --bg: #{color('bg', $theme)};
+  --bg2: #{color('bg2', $theme)};
+  --bg3: #{color('bg3', $theme)};
+  --bg4: #{color('bg4', $theme)};
+  --border: #{color('border', $theme)};
+  --border2: #{color('border2', $theme)};
+  --text: #{color('text', $theme)};
+  --text2: #{color('text2', $theme)};
+  --text3: #{color('text3', $theme)};
+  --accent: #{color('accent', $theme)};
+  --accent2: #{color('accent2', $theme)};
+  --accent-bg: #{color('accent-bg', $theme)};
+  --danger: #{color('danger', $theme)};
+  --success: #{color('success', $theme)};
+  --warning: #{color('warning', $theme)};
+  --info: #{color('info', $theme)};
+  --pri-low-bg: #{color('pri-low-bg', $theme)};
+  --pri-low-text: #{color('pri-low-text', $theme)};
+  --pri-medium-bg: #{color('pri-medium-bg', $theme)};
+  --pri-medium-text: #{color('pri-medium-text', $theme)};
+  --pri-high-bg: #{color('pri-high-bg', $theme)};
+  --pri-high-text: #{color('pri-high-text', $theme)};
+  --pri-critical-bg: #{color('pri-critical-bg', $theme)};
+  --pri-critical-text: #{color('pri-critical-text', $theme)};
+  --toast-success-bg: #{color('toast-success-bg', $theme)};
+  --toast-success-border: #{color('toast-success-border', $theme)};
+  --toast-success-text: #{color('toast-success-text', $theme)};
+  --toast-error-bg: #{color('toast-error-bg', $theme)};
+  --toast-error-border: #{color('toast-error-border', $theme)};
+  --toast-error-text: #{color('toast-error-text', $theme)};
+}
